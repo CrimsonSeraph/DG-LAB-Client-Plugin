@@ -8,6 +8,7 @@ DG-LAB-Client 的插件发布仓库：插件的源码包、发行包，以及插
 banners/            插件市场封面图（jpg）
   gsi.jpg           Game State Integration 插件封面
   warthunder.jpg    War Thunder 插件封面
+  aliceincradle.jpg Alice in Cradle 插件封面
 ```
 
 插件包与清单文件会在后续阶段加入本仓库；封面图按上面的约定放在 `banners/` 下，
@@ -18,6 +19,8 @@ banners/            插件市场封面图（jpg）
 ```
 https://raw.githubusercontent.com/CrimsonSeraph/DG-LAB-Client-Plugin/main/banners/gsi.jpg
 https://raw.githubusercontent.com/CrimsonSeraph/DG-LAB-Client-Plugin/main/banners/warthunder.jpg
+https://raw.githubusercontent.com/CrimsonSeraph/DG-LAB-Client-Plugin/main/banners/aliceincradle.jpg
+
 ```
 
 ## 许可
